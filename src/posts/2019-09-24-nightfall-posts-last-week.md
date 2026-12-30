@@ -3,7 +3,7 @@ title:  "Nightfall Posts from the Last Week"
 topics:   [machine learning, nightfall, AI, bot]
 ---
 
-This post is simply a collection of some of my favorite webcomics that my synthetic intelligence, [nightfall](https://nightfall.glitch.me), 
+This post is simply a collection of some of my favorite webcomics that my synthetic intelligence, nightfall, 
 created during the last week and a half from September 15-24, 2019. 
 
 The week prior I re-trained nightfall's model on some more of Isaac Asimov's stories, and that greatly increased the diversity 

@@ -3,7 +3,7 @@ title:  "Open AI - Taxi Reinforcement Learning Notebook"
 topics:   [open ai, reinforcement learning, machine learning, AI]
 ---
 
-A notebook detailing how to work through the Open AI taxi reinforcement learning problem written in Python 3. [Source for environment documentation](https://gym.openai.com/envs/Taxi-v2/). 
+A notebook detailing how to work through the Open AI taxi reinforcement learning problem written in Python 3. [Source for environment documentation](https://gymnasium.farama.org/environments/toy_text/taxi/). 
 
 ```python
 import gym
@@ -29,7 +29,7 @@ print("State Space {}".format(env.observation_space))
     State Space Discrete(500)
     
 
-## Solve enviroment without reinforcement
+## Solve environment without reinforcement
 
 
 ```python
