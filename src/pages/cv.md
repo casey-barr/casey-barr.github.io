@@ -15,18 +15,20 @@ permalink: /cv/
 
 ### Work Experience
 
-&nbsp;&nbsp;&nbsp;&nbsp;2021–now  \| **ConsenSys Inc.**, Data @ MetaMask
+&nbsp;&nbsp;&nbsp;&nbsp;2025–now  \| **Consensys**, Senior Quantitative Researcher
+
+&nbsp;&nbsp;&nbsp;&nbsp;2021–2025 \| **Consensys**, Data @ MetaMask
 
 &nbsp;&nbsp;&nbsp;&nbsp;2018–2021 \| **Lufthansa Technik**
 
-&nbsp;&nbsp;&nbsp;&nbsp;2016-2018 \| **Ernst & Young LLP**, Analyst - Advisory Services
+&nbsp;&nbsp;&nbsp;&nbsp;2016–2018 \| **Ernst & Young LLP**, Analyst - Advisory Services
 
-&nbsp;&nbsp;&nbsp;&nbsp;2016-2016 \| **Florida State University Department of Economics**, Intern
+&nbsp;&nbsp;&nbsp;&nbsp;2016–2016 \| **Florida State University Department of Economics**, Intern
 
 ### Honors and Awards
 
 &nbsp;&nbsp;&nbsp;&nbsp;2017 | **Student Paper Award**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Asociation of Private Enterprise Education Research Competition
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Association of Private Enterprise Education Research Competition
 
 &nbsp;&nbsp;&nbsp;&nbsp;2017 | **Florida State University Travel Grant**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;44th Annual Meeting, The Association of Private Enterprise Education
