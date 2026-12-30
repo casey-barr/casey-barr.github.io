@@ -5,7 +5,7 @@ topics:   [anaconda, proxy, firewall]
 
 ## Using Anaconda Behind a Firewall or Proxy
 
-This *very* brief blog post will document how to configure Anaconda's `.condarc` file to be able download packages from an external server in a Corporate environment. I'm mainly writing this so I don't have to Google it again if I forget.
+This *very* brief blog post will document how to configure Anaconda's `.condarc` file to be able to download packages from an external server in a Corporate environment. I'm mainly writing this so I don't have to Google it again if I forget.
 
 To begin, you first have to create the `.condarc` file. Open an Anaconda prompt and type:
 

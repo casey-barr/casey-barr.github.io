@@ -78,6 +78,5 @@ Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the
 site and publishes it to GitHub Pages.
 
 **This requires Pages to be set to build from GitHub Actions** — Settings →
-Pages → Build and deployment → Source → "GitHub Actions". Until that is
-switched, Pages keeps serving whatever the old Jekyll build last produced and
-the workflow's output goes nowhere.
+Pages → Build and deployment → Source → "GitHub Actions", which it is. With
+any other source, the workflow's output goes nowhere.

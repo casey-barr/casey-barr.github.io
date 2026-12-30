@@ -13,7 +13,7 @@ permalink: /reading-log/
 
 ### Artificial Intelligence
 
-[2019-07-31 - A Critique of Pure Learning: What Artifical Neural Networks can Learn from Animal Brains](https://www.biorxiv.org/content/biorxiv/early/2019/03/20/582643.full.pdf)
+[2019-07-31 - A Critique of Pure Learning: What Artificial Neural Networks can Learn from Animal Brains](https://www.biorxiv.org/content/biorxiv/early/2019/03/20/582643.full.pdf)
 
 [2019-06-13 - Text-based Editing of Talking-head Video](https://arxiv.org/abs/1906.01524)
 
@@ -21,7 +21,7 @@ permalink: /reading-log/
 
 [2019-06-02 - How to do Research At the MIT AI Lab](https://dspace.mit.edu/bitstream/handle/1721.1/41487/AI_WP_316.pdf)
 
-***2019-07-31 - A Critique of Pure Learning: What Artifical Neural Networks can Learn from Animal Brains*** - Anthony M. Zador 
+***2019-07-31 - A Critique of Pure Learning: What Artificial Neural Networks can Learn from Animal Brains*** - Anthony M. Zador 
 
 >"In this view, supervised learning in ANNs should not be viewed as the analog of learning in animals. Instead, since
 most of the data that contribute an animal’s fitness are encoded by evolution into the genome, it would perhaps be just
@@ -45,7 +45,7 @@ and learning."
 
 [2019-08-09 - A Recipe for Training Neural Networks](http://karpathy.github.io/2019/04/25/recipe/)
 
-[2019-06-21 - Searching for Activation Functions](https://arxiv.org/pdf/1710.05941;%20http://arxiv.org/abs/1710.05941.pdf)
+[2019-06-21 - Searching for Activation Functions](https://arxiv.org/abs/1710.05941)
 
 [2019-06-16 - An Empirical Exploration of Recurrent Network Architectures](http://proceedings.mlr.press/v37/jozefowicz15.pdf)
 
@@ -61,7 +61,7 @@ and learning."
 >"We then empirically validated the best discovered activation function, which we call Swish and is defined as f(x) = x · sigmoid(βx). Our experiments used models and hyperparameters that were designed for ReLU and just replaced the ReLU activation function with Swish; even this simple, suboptimal procedure resulted in Swish consistently outperforming ReLU and other activation functions ... The simplicity of Swish and its similarity to ReLU means that replacing ReLUs in any network is just a simple one line code change."
 
 
-***An Empirical Exploration of Recurrrent Network Architectures*** - Jozefowicz Rafal, Wojciech Zaremba, and Ilya Sutskever
+***An Empirical Exploration of Recurrent Network Architectures*** - Jozefowicz Rafal, Wojciech Zaremba, and Ilya Sutskever
 >"Importantly, adding a bias of size 1 significantly improved the performance of the LSTM on tasks where it fell behind the GRU and MUT1. Thus we recommend adding a bias of 1 to the forget gate of every LSTM in every application; it is easy to do often results in better performance on our tasks. This adjustment is the simple improvement over the LSTM that we set out to discover."
 
 ***Random Search for Hyper-Parameter Optimization*** - Bengio Yoshua, and Bergstra James
@@ -112,7 +112,7 @@ and learning."
 
 [2023-11-25 - Snow Crash by Neal Stephenson](https://www.goodreads.com/en/book/show/40651883)
 
-[2020-11-06 - A Forgotten Election Day Massacre in Florida that Still Haunts Today](https://www.ozy.com/true-and-stories/a-forgotten-election-day-massacre-in-florida-that-still-haunts-today/395395/)
+[2020-11-06 - A Forgotten Election Day Massacre in Florida that Still Haunts Today](https://web.archive.org/web/20211203172412/https://www.ozy.com/true-and-stories/a-forgotten-election-day-massacre-in-florida-that-still-haunts-today/395395/)
 
 [2019-10-15 - Write a List of Your Values and Everything Else Will Follow](https://forge.medium.com/write-a-list-of-your-values-and-everything-else-will-follow-517d2f17964e)
 
@@ -148,7 +148,7 @@ and learning."
 ***Beating the Averages*** - Paul Graham
 >"You can't trust the opinions of the others, because of the Blub paradox: they're satisfied with whatever language they happen to use, because it dictates the way they think about programs."
 
-***Inside Tokyo's audiphile venues*** - Aaron Coultate
+***Inside Tokyo's audiophile venues*** - Aaron Coultate
 >"At Bridge, Ariizumi says he was taken in by the concept of the "Third Place," a term used by American sociologist Ray Oldenburg loosely defined as somewhere for people to relax and mingle in between their time at work and home .... I wanted to have a space where people can get away from stress, from tiring days, to take it easy and relax. Those are ordinary, but important, things in our lives."
 
 >Tokyo, in general, seems like such a great place. My next holiday I plan to go there.
